@@ -1,0 +1,29 @@
+# https://www.robotstxt.org/robotstxt.html
+User-agent: *
+Allow: /
+Allow: /signup
+Allow: /login
+
+Disallow: /api/
+Disallow: /.next/
+Disallow: /node_modules/
+Disallow: /*.json$
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Slurp
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Sitemap
+Sitemap: https://campuslink.ng/sitemap.xml
+
+# Crawl delay
+Crawl-delay: 1
