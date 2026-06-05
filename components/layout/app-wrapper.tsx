@@ -3,6 +3,7 @@
 import { ReactNode, useState } from 'react';
 import { NewSidebar } from './new-sidebar';
 import { TopHeader } from './top-header';
+import { Footer } from '@/components/footer';
 
 interface AppWrapperProps {
   children: ReactNode;
@@ -21,16 +22,17 @@ export function AppWrapper({ children, breadcrumb }: AppWrapperProps) {
   };
 
   return (
-    <div className="min-h-screen bg-background">
+    <div className="flex flex-col min-h-screen bg-background">
       <NewSidebar isOpen={isMobileMenuOpen} onClose={closeMobileMenu} />
       <TopHeader 
         breadcrumb={breadcrumb} 
         onMobileMenuToggle={toggleMobileMenu}
         isMobileMenuOpen={isMobileMenuOpen}
       />
-      <main className="ml-0 md:ml-56 mt-16 min-h-screen">
+      <main className="flex-1 ml-0 md:ml-56 mt-16">
         {children}
       </main>
+      <Footer />
     </div>
   );
 }

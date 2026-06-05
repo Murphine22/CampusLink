@@ -2,6 +2,7 @@
 
 import Link from 'next/link';
 import { Search, BookOpen, HelpCircle, Store, Award, Briefcase, Users } from 'lucide-react';
+import { Footer } from '@/components/footer';
 
 const featureCards = [
   {
@@ -50,7 +51,7 @@ const featureCards = [
 
 export function NewHomePage() {
   return (
-    <div className="min-h-screen">
+    <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
       <div
         className="relative h-screen md:h-[500px] bg-cover bg-center"
@@ -106,7 +107,7 @@ export function NewHomePage() {
       </div>
 
       {/* Feature Cards */}
-      <div className="px-6 md:px-8 lg:px-16 py-12 max-w-6xl mx-auto">
+      <div className="flex-1 px-6 md:px-8 lg:px-16 py-12 max-w-6xl mx-auto w-full">
         <div className="grid grid-cols-2 md:grid-cols-3 gap-4 md:gap-6">
           {featureCards.map((card) => (
             <Link
@@ -123,6 +124,8 @@ export function NewHomePage() {
           ))}
         </div>
       </div>
+
+      <Footer />
     </div>
   );
 }

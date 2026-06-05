@@ -1,10 +1,11 @@
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
+import { Footer } from '@/components/footer';
 
 export function HomePage() {
   return (
-    <div className="min-h-screen">
+    <div className="flex flex-col min-h-screen">
       {/* Hero Section */}
       <div 
         className="relative overflow-hidden bg-cover bg-center px-6 py-20"
@@ -44,7 +45,7 @@ export function HomePage() {
       </div>
 
       {/* Quick Links */}
-      <div className="px-6 py-16">
+      <div className="flex-1 px-6 py-16">
         <div className="mx-auto max-w-6xl">
           <h2 className="mb-8 text-2xl font-bold text-foreground">Explore Opportunities</h2>
           
@@ -111,6 +112,8 @@ export function HomePage() {
           </div>
         </div>
       </div>
+
+      <Footer />
     </div>
   );
 }
