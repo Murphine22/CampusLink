@@ -1,7 +1,6 @@
 import { ArrowRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import Link from 'next/link';
-import { Footer } from '@/components/footer';
 
 export function HomePage() {
   return (
@@ -112,8 +111,6 @@ export function HomePage() {
           </div>
         </div>
       </div>
-
-      <Footer />
     </div>
   );
 }

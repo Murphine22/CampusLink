@@ -2,7 +2,6 @@
 
 import Link from 'next/link';
 import { Search, BookOpen, HelpCircle, Store, Award, Briefcase, Users } from 'lucide-react';
-import { Footer } from '@/components/footer';
 
 const featureCards = [
   {
@@ -124,8 +123,6 @@ export function NewHomePage() {
           ))}
         </div>
       </div>
-
-      <Footer />
     </div>
   );
 }
