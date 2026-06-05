@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Instagram, Linkedin, Twitter } from 'lucide-react'
+import { Facebook, Instagram, Linkedin, Twitter } from 'lucide-react'
 
 export function Footer() {
   return (
@@ -44,6 +44,9 @@ export function Footer() {
             © 2026 CampusLink. Built for Nigerian students.
           </p>
           <div className="flex gap-4 mt-4 sm:mt-0">
+            <a href="#" aria-label="Facebook" className="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400 transition-colors duration-300">
+              <Facebook size={20} />
+            </a>
             <a href="#" aria-label="Twitter" className="text-gray-600 dark:text-gray-400 hover:text-green-600 dark:hover:text-green-400 transition-colors duration-300">
               <Twitter size={20} />
             </a>
